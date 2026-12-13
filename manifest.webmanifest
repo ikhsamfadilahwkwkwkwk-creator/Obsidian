@@ -1,0 +1,13 @@
+{
+  "name": "Obsidian Tower Roguelike",
+  "short_name": "ObsidianTower",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090608",
+  "theme_color": "#090608",
+  "start_url": "./index.html",
+  "scope": "./",
+  "icons": [
+    {"src": "assets/tower/tower_stage_4_3x.png", "sizes": "288x288", "type": "image/png", "purpose": "any"}
+  ]
+}

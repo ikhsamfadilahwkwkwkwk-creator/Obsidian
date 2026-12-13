@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#181014" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <title>Obsidian Tower Roguelike</title>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <div class="mobile-shell">
+    <header class="topbar">
+      <div class="hud-row">
+        <span id="hud-level">LV.1 CHAPEL CRYPT</span>
+        <span id="hud-coins">60G</span>
+      </div>
+      <div id="hud-hp" class="hp-strip">TOWER 260/260</div>
+    </header>
+    <main class="arena-wrap">
+      <canvas id="game" width="720" height="960"></canvas>
+      <div id="overlay" class="overlay" hidden></div>
+      <div id="toast" class="toast" hidden></div>
+    </main>
+    <section id="drawer" class="drawer" hidden>
+      <div id="slots"></div>
+      <div id="synergy"></div>
+      <div id="skill-panel"></div>
+    </section>
+    <nav class="bottom-bar">
+      <button type="button" id="btn-slots" class="tab-btn">SLOTS (7)</button>
+      <button type="button" id="btn-tree" class="tab-btn">SKILLS</button>
+      <button type="button" id="btn-retry" class="gold-btn">SIEGE</button>
+    </nav>
+  </div>
+  <script src="src/game.js" defer></script>
+</body>
+</html>

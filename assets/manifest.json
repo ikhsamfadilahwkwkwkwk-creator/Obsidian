@@ -1,0 +1,9957 @@
+{
+ "name": "obsidian-dark-fantasy-roguelike-asset-pack",
+ "style": "obsidian-royal-gold",
+ "counts": {
+  "base_models": 138,
+  "slotted_cards": 240,
+  "unique_assets": 378,
+  "asset_pngs": 756,
+  "animation_frames": 450,
+  "breakdown": {
+   "soldiers": 48,
+   "enemies": 18,
+   "bosses": 3,
+   "tower_and_cursor": 7,
+   "props": 30,
+   "ui_hud_skill_nodes": 32,
+   "cards": 240
+  }
+ },
+ "scales": [
+  "1x native (name.png)",
+  "3x Image.NEAREST (name_3x.png)"
+ ],
+ "notes": [
+  "Multi-frame assets are horizontal strips: frame i starts at x = i * frame_width (see frames / atlas.json).",
+  "Tower PNGs are 96x96: a 32x32 core keep ringed by seven 24x24 mount sockets.",
+  "Cursor ring PNGs are 64x64.",
+  "atlas.png packs every animation frame at 1x."
+ ],
+ "palette": {
+  "backgrounds": {
+   "void": "#090608",
+   "obsidian": "#120b0e",
+   "plum_dark": "#1a1114",
+   "panel": "#22161b",
+   "slot_fill": "#140d10",
+   "slot_hover": "#281b21",
+   "top_bar": "#181014"
+  },
+  "borders": {
+   "outline": "#090608",
+   "muted": "#3a2930",
+   "bevel_mid": "#4f3941",
+   "bevel_hi": "#6b4f58",
+   "gold_shadow": "#7c5a24",
+   "gold_mid": "#c99c3c",
+   "gold_hi": "#f0c858",
+   "gold_bright": "#f8dc78",
+   "cta_face": "#f0c858",
+   "cta_highlight": "#fae28c",
+   "cta_lip": "#a87e28",
+   "cta_text": "#120b0e"
+  },
+  "light_bands": [
+   "#f8e4a8",
+   "#c8a868",
+   "#786848",
+   "#4a4030",
+   "#2c2420",
+   "#1c1416"
+  ]
+ },
+ "assets": [
+  {
+   "id": "melee_rare_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/melee/melee_rare_1.png",
+   "file_3x": "soldiers/melee/melee_rare_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 1,
+   "weapon": "sword",
+   "head": "hood",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "melee_rare_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/melee/melee_rare_2.png",
+   "file_3x": "soldiers/melee/melee_rare_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 2,
+   "weapon": "halberd",
+   "head": "kettle",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "melee_rare_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/melee/melee_rare_3.png",
+   "file_3x": "soldiers/melee/melee_rare_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 3,
+   "weapon": "cleaver",
+   "head": "sallet",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "melee_epic_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/melee/melee_epic_1.png",
+   "file_3x": "soldiers/melee/melee_epic_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 1,
+   "weapon": "sword",
+   "head": "plume",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "melee_epic_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/melee/melee_epic_2.png",
+   "file_3x": "soldiers/melee/melee_epic_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 2,
+   "weapon": "halberd",
+   "head": "cowl",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "melee_epic_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/melee/melee_epic_3.png",
+   "file_3x": "soldiers/melee/melee_epic_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 3,
+   "weapon": "cleaver",
+   "head": "mitre",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "melee_legendary_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/melee/melee_legendary_1.png",
+   "file_3x": "soldiers/melee/melee_legendary_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 1,
+   "weapon": "sword",
+   "head": "horned",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "melee_legendary_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/melee/melee_legendary_2.png",
+   "file_3x": "soldiers/melee/melee_legendary_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 2,
+   "weapon": "halberd",
+   "head": "crownhelm",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "melee_legendary_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/melee/melee_legendary_3.png",
+   "file_3x": "soldiers/melee/melee_legendary_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 3,
+   "weapon": "cleaver",
+   "head": "winged",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "melee_mythical_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/melee/melee_mythical_1.png",
+   "file_3x": "soldiers/melee/melee_mythical_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 1,
+   "weapon": "sword",
+   "head": "visor",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "melee_mythical_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/melee/melee_mythical_2.png",
+   "file_3x": "soldiers/melee/melee_mythical_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 2,
+   "weapon": "halberd",
+   "head": "visor",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "melee_mythical_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/melee/melee_mythical_3.png",
+   "file_3x": "soldiers/melee/melee_mythical_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 3,
+   "weapon": "cleaver",
+   "head": "crest",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "ranged_rare_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/ranged/ranged_rare_1.png",
+   "file_3x": "soldiers/ranged/ranged_rare_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 1,
+   "weapon": "bow",
+   "head": "hood",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "ranged_rare_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/ranged/ranged_rare_2.png",
+   "file_3x": "soldiers/ranged/ranged_rare_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 2,
+   "weapon": "staff",
+   "head": "kettle",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "ranged_rare_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/ranged/ranged_rare_3.png",
+   "file_3x": "soldiers/ranged/ranged_rare_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 3,
+   "weapon": "wand",
+   "head": "sallet",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "ranged_epic_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/ranged/ranged_epic_1.png",
+   "file_3x": "soldiers/ranged/ranged_epic_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 1,
+   "weapon": "bow",
+   "head": "plume",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "ranged_epic_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/ranged/ranged_epic_2.png",
+   "file_3x": "soldiers/ranged/ranged_epic_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 2,
+   "weapon": "staff",
+   "head": "cowl",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "ranged_epic_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/ranged/ranged_epic_3.png",
+   "file_3x": "soldiers/ranged/ranged_epic_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 3,
+   "weapon": "wand",
+   "head": "mitre",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "ranged_legendary_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/ranged/ranged_legendary_1.png",
+   "file_3x": "soldiers/ranged/ranged_legendary_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 1,
+   "weapon": "bow",
+   "head": "horned",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "ranged_legendary_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/ranged/ranged_legendary_2.png",
+   "file_3x": "soldiers/ranged/ranged_legendary_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 2,
+   "weapon": "staff",
+   "head": "crownhelm",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "ranged_legendary_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/ranged/ranged_legendary_3.png",
+   "file_3x": "soldiers/ranged/ranged_legendary_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 3,
+   "weapon": "wand",
+   "head": "winged",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "ranged_mythical_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/ranged/ranged_mythical_1.png",
+   "file_3x": "soldiers/ranged/ranged_mythical_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 1,
+   "weapon": "bow",
+   "head": "visor",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "ranged_mythical_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/ranged/ranged_mythical_2.png",
+   "file_3x": "soldiers/ranged/ranged_mythical_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 2,
+   "weapon": "staff",
+   "head": "visor",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "ranged_mythical_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/ranged/ranged_mythical_3.png",
+   "file_3x": "soldiers/ranged/ranged_mythical_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 3,
+   "weapon": "wand",
+   "head": "crest",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "healer_rare_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/healer/healer_rare_1.png",
+   "file_3x": "soldiers/healer/healer_rare_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 1,
+   "weapon": "censer",
+   "head": "hood",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "healer_rare_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/healer/healer_rare_2.png",
+   "file_3x": "soldiers/healer/healer_rare_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 2,
+   "weapon": "chalice",
+   "head": "kettle",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "healer_rare_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/healer/healer_rare_3.png",
+   "file_3x": "soldiers/healer/healer_rare_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 3,
+   "weapon": "lantern",
+   "head": "sallet",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "healer_epic_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/healer/healer_epic_1.png",
+   "file_3x": "soldiers/healer/healer_epic_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 1,
+   "weapon": "censer",
+   "head": "plume",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "healer_epic_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/healer/healer_epic_2.png",
+   "file_3x": "soldiers/healer/healer_epic_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 2,
+   "weapon": "chalice",
+   "head": "cowl",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "healer_epic_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/healer/healer_epic_3.png",
+   "file_3x": "soldiers/healer/healer_epic_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 3,
+   "weapon": "lantern",
+   "head": "mitre",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "healer_legendary_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/healer/healer_legendary_1.png",
+   "file_3x": "soldiers/healer/healer_legendary_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 1,
+   "weapon": "censer",
+   "head": "horned",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "healer_legendary_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/healer/healer_legendary_2.png",
+   "file_3x": "soldiers/healer/healer_legendary_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 2,
+   "weapon": "chalice",
+   "head": "crownhelm",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "healer_legendary_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/healer/healer_legendary_3.png",
+   "file_3x": "soldiers/healer/healer_legendary_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 3,
+   "weapon": "lantern",
+   "head": "winged",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "healer_mythical_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/healer/healer_mythical_1.png",
+   "file_3x": "soldiers/healer/healer_mythical_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 1,
+   "weapon": "censer",
+   "head": "visor",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "healer_mythical_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/healer/healer_mythical_2.png",
+   "file_3x": "soldiers/healer/healer_mythical_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 2,
+   "weapon": "chalice",
+   "head": "visor",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "healer_mythical_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/healer/healer_mythical_3.png",
+   "file_3x": "soldiers/healer/healer_mythical_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 3,
+   "weapon": "lantern",
+   "head": "crest",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "support_rare_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/support/support_rare_1.png",
+   "file_3x": "soldiers/support/support_rare_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 1,
+   "weapon": "banner",
+   "head": "hood",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "support_rare_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/support/support_rare_2.png",
+   "file_3x": "soldiers/support/support_rare_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 2,
+   "weapon": "horn",
+   "head": "kettle",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "support_rare_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/support/support_rare_3.png",
+   "file_3x": "soldiers/support/support_rare_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 3,
+   "weapon": "tome",
+   "head": "sallet",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "support_epic_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/support/support_epic_1.png",
+   "file_3x": "soldiers/support/support_epic_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 1,
+   "weapon": "banner",
+   "head": "plume",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "support_epic_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/support/support_epic_2.png",
+   "file_3x": "soldiers/support/support_epic_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 2,
+   "weapon": "horn",
+   "head": "cowl",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "support_epic_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/support/support_epic_3.png",
+   "file_3x": "soldiers/support/support_epic_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 3,
+   "weapon": "tome",
+   "head": "mitre",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "support_legendary_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/support/support_legendary_1.png",
+   "file_3x": "soldiers/support/support_legendary_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 1,
+   "weapon": "banner",
+   "head": "horned",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "support_legendary_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/support/support_legendary_2.png",
+   "file_3x": "soldiers/support/support_legendary_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 2,
+   "weapon": "horn",
+   "head": "crownhelm",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "support_legendary_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/support/support_legendary_3.png",
+   "file_3x": "soldiers/support/support_legendary_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 3,
+   "weapon": "tome",
+   "head": "winged",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "support_mythical_1",
+   "group": "soldiers",
+   "file_1x": "soldiers/support/support_mythical_1.png",
+   "file_3x": "soldiers/support/support_mythical_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 1,
+   "weapon": "banner",
+   "head": "visor",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "support_mythical_2",
+   "group": "soldiers",
+   "file_1x": "soldiers/support/support_mythical_2.png",
+   "file_3x": "soldiers/support/support_mythical_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 2,
+   "weapon": "horn",
+   "head": "visor",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "support_mythical_3",
+   "group": "soldiers",
+   "file_1x": "soldiers/support/support_mythical_3.png",
+   "file_3x": "soldiers/support/support_mythical_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 3,
+   "weapon": "tome",
+   "head": "crest",
+   "native": "16x16",
+   "animation": [
+    "idle_a",
+    "idle_b"
+   ]
+  },
+  {
+   "id": "melee_rare_1_light",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_1_light.png",
+   "file_3x": "cards/melee/melee_rare_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 1,
+   "element": "light",
+   "base": "melee_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_rare_1_fire",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_1_fire.png",
+   "file_3x": "cards/melee/melee_rare_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 1,
+   "element": "fire",
+   "base": "melee_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_rare_1_dark",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_1_dark.png",
+   "file_3x": "cards/melee/melee_rare_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 1,
+   "element": "dark",
+   "base": "melee_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_rare_1_tree",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_1_tree.png",
+   "file_3x": "cards/melee/melee_rare_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 1,
+   "element": "tree",
+   "base": "melee_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_rare_1_rock",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_1_rock.png",
+   "file_3x": "cards/melee/melee_rare_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 1,
+   "element": "rock",
+   "base": "melee_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_rare_2_light",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_2_light.png",
+   "file_3x": "cards/melee/melee_rare_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 2,
+   "element": "light",
+   "base": "melee_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_rare_2_fire",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_2_fire.png",
+   "file_3x": "cards/melee/melee_rare_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 2,
+   "element": "fire",
+   "base": "melee_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_rare_2_dark",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_2_dark.png",
+   "file_3x": "cards/melee/melee_rare_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 2,
+   "element": "dark",
+   "base": "melee_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_rare_2_tree",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_2_tree.png",
+   "file_3x": "cards/melee/melee_rare_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 2,
+   "element": "tree",
+   "base": "melee_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_rare_2_rock",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_2_rock.png",
+   "file_3x": "cards/melee/melee_rare_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 2,
+   "element": "rock",
+   "base": "melee_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_rare_3_light",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_3_light.png",
+   "file_3x": "cards/melee/melee_rare_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 3,
+   "element": "light",
+   "base": "melee_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_rare_3_fire",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_3_fire.png",
+   "file_3x": "cards/melee/melee_rare_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 3,
+   "element": "fire",
+   "base": "melee_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_rare_3_dark",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_3_dark.png",
+   "file_3x": "cards/melee/melee_rare_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 3,
+   "element": "dark",
+   "base": "melee_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_rare_3_tree",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_3_tree.png",
+   "file_3x": "cards/melee/melee_rare_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 3,
+   "element": "tree",
+   "base": "melee_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_rare_3_rock",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_rare_3_rock.png",
+   "file_3x": "cards/melee/melee_rare_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "rare",
+   "variant": 3,
+   "element": "rock",
+   "base": "melee_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_1_light",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_1_light.png",
+   "file_3x": "cards/melee/melee_epic_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 1,
+   "element": "light",
+   "base": "melee_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_1_fire",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_1_fire.png",
+   "file_3x": "cards/melee/melee_epic_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 1,
+   "element": "fire",
+   "base": "melee_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_1_dark",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_1_dark.png",
+   "file_3x": "cards/melee/melee_epic_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 1,
+   "element": "dark",
+   "base": "melee_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_1_tree",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_1_tree.png",
+   "file_3x": "cards/melee/melee_epic_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 1,
+   "element": "tree",
+   "base": "melee_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_1_rock",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_1_rock.png",
+   "file_3x": "cards/melee/melee_epic_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 1,
+   "element": "rock",
+   "base": "melee_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_2_light",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_2_light.png",
+   "file_3x": "cards/melee/melee_epic_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 2,
+   "element": "light",
+   "base": "melee_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_2_fire",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_2_fire.png",
+   "file_3x": "cards/melee/melee_epic_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 2,
+   "element": "fire",
+   "base": "melee_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_2_dark",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_2_dark.png",
+   "file_3x": "cards/melee/melee_epic_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 2,
+   "element": "dark",
+   "base": "melee_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_2_tree",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_2_tree.png",
+   "file_3x": "cards/melee/melee_epic_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 2,
+   "element": "tree",
+   "base": "melee_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_2_rock",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_2_rock.png",
+   "file_3x": "cards/melee/melee_epic_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 2,
+   "element": "rock",
+   "base": "melee_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_3_light",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_3_light.png",
+   "file_3x": "cards/melee/melee_epic_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 3,
+   "element": "light",
+   "base": "melee_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_3_fire",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_3_fire.png",
+   "file_3x": "cards/melee/melee_epic_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 3,
+   "element": "fire",
+   "base": "melee_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_3_dark",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_3_dark.png",
+   "file_3x": "cards/melee/melee_epic_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 3,
+   "element": "dark",
+   "base": "melee_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_3_tree",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_3_tree.png",
+   "file_3x": "cards/melee/melee_epic_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 3,
+   "element": "tree",
+   "base": "melee_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_epic_3_rock",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_epic_3_rock.png",
+   "file_3x": "cards/melee/melee_epic_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "epic",
+   "variant": 3,
+   "element": "rock",
+   "base": "melee_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_1_light",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_1_light.png",
+   "file_3x": "cards/melee/melee_legendary_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "light",
+   "base": "melee_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_1_fire",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_1_fire.png",
+   "file_3x": "cards/melee/melee_legendary_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "fire",
+   "base": "melee_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_1_dark",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_1_dark.png",
+   "file_3x": "cards/melee/melee_legendary_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "dark",
+   "base": "melee_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_1_tree",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_1_tree.png",
+   "file_3x": "cards/melee/melee_legendary_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "tree",
+   "base": "melee_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_1_rock",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_1_rock.png",
+   "file_3x": "cards/melee/melee_legendary_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "rock",
+   "base": "melee_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_2_light",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_2_light.png",
+   "file_3x": "cards/melee/melee_legendary_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "light",
+   "base": "melee_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_2_fire",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_2_fire.png",
+   "file_3x": "cards/melee/melee_legendary_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "fire",
+   "base": "melee_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_2_dark",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_2_dark.png",
+   "file_3x": "cards/melee/melee_legendary_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "dark",
+   "base": "melee_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_2_tree",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_2_tree.png",
+   "file_3x": "cards/melee/melee_legendary_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "tree",
+   "base": "melee_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_2_rock",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_2_rock.png",
+   "file_3x": "cards/melee/melee_legendary_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "rock",
+   "base": "melee_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_3_light",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_3_light.png",
+   "file_3x": "cards/melee/melee_legendary_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "light",
+   "base": "melee_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_3_fire",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_3_fire.png",
+   "file_3x": "cards/melee/melee_legendary_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "fire",
+   "base": "melee_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_3_dark",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_3_dark.png",
+   "file_3x": "cards/melee/melee_legendary_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "dark",
+   "base": "melee_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_3_tree",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_3_tree.png",
+   "file_3x": "cards/melee/melee_legendary_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "tree",
+   "base": "melee_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_legendary_3_rock",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_legendary_3_rock.png",
+   "file_3x": "cards/melee/melee_legendary_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "rock",
+   "base": "melee_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_1_light",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_1_light.png",
+   "file_3x": "cards/melee/melee_mythical_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "light",
+   "base": "melee_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_1_fire",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_1_fire.png",
+   "file_3x": "cards/melee/melee_mythical_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "fire",
+   "base": "melee_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_1_dark",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_1_dark.png",
+   "file_3x": "cards/melee/melee_mythical_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "dark",
+   "base": "melee_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_1_tree",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_1_tree.png",
+   "file_3x": "cards/melee/melee_mythical_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "tree",
+   "base": "melee_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_1_rock",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_1_rock.png",
+   "file_3x": "cards/melee/melee_mythical_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "rock",
+   "base": "melee_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_2_light",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_2_light.png",
+   "file_3x": "cards/melee/melee_mythical_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "light",
+   "base": "melee_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_2_fire",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_2_fire.png",
+   "file_3x": "cards/melee/melee_mythical_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "fire",
+   "base": "melee_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_2_dark",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_2_dark.png",
+   "file_3x": "cards/melee/melee_mythical_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "dark",
+   "base": "melee_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_2_tree",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_2_tree.png",
+   "file_3x": "cards/melee/melee_mythical_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "tree",
+   "base": "melee_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_2_rock",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_2_rock.png",
+   "file_3x": "cards/melee/melee_mythical_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "rock",
+   "base": "melee_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_3_light",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_3_light.png",
+   "file_3x": "cards/melee/melee_mythical_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "light",
+   "base": "melee_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_3_fire",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_3_fire.png",
+   "file_3x": "cards/melee/melee_mythical_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "fire",
+   "base": "melee_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_3_dark",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_3_dark.png",
+   "file_3x": "cards/melee/melee_mythical_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "dark",
+   "base": "melee_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_3_tree",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_3_tree.png",
+   "file_3x": "cards/melee/melee_mythical_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "tree",
+   "base": "melee_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "melee_mythical_3_rock",
+   "group": "cards",
+   "file_1x": "cards/melee/melee_mythical_3_rock.png",
+   "file_3x": "cards/melee/melee_mythical_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "melee",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "rock",
+   "base": "melee_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_1_light",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_1_light.png",
+   "file_3x": "cards/ranged/ranged_rare_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 1,
+   "element": "light",
+   "base": "ranged_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_1_fire",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_1_fire.png",
+   "file_3x": "cards/ranged/ranged_rare_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 1,
+   "element": "fire",
+   "base": "ranged_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_1_dark",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_1_dark.png",
+   "file_3x": "cards/ranged/ranged_rare_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 1,
+   "element": "dark",
+   "base": "ranged_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_1_tree",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_1_tree.png",
+   "file_3x": "cards/ranged/ranged_rare_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 1,
+   "element": "tree",
+   "base": "ranged_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_1_rock",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_1_rock.png",
+   "file_3x": "cards/ranged/ranged_rare_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 1,
+   "element": "rock",
+   "base": "ranged_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_2_light",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_2_light.png",
+   "file_3x": "cards/ranged/ranged_rare_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 2,
+   "element": "light",
+   "base": "ranged_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_2_fire",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_2_fire.png",
+   "file_3x": "cards/ranged/ranged_rare_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 2,
+   "element": "fire",
+   "base": "ranged_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_2_dark",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_2_dark.png",
+   "file_3x": "cards/ranged/ranged_rare_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 2,
+   "element": "dark",
+   "base": "ranged_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_2_tree",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_2_tree.png",
+   "file_3x": "cards/ranged/ranged_rare_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 2,
+   "element": "tree",
+   "base": "ranged_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_2_rock",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_2_rock.png",
+   "file_3x": "cards/ranged/ranged_rare_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 2,
+   "element": "rock",
+   "base": "ranged_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_3_light",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_3_light.png",
+   "file_3x": "cards/ranged/ranged_rare_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 3,
+   "element": "light",
+   "base": "ranged_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_3_fire",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_3_fire.png",
+   "file_3x": "cards/ranged/ranged_rare_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 3,
+   "element": "fire",
+   "base": "ranged_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_3_dark",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_3_dark.png",
+   "file_3x": "cards/ranged/ranged_rare_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 3,
+   "element": "dark",
+   "base": "ranged_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_3_tree",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_3_tree.png",
+   "file_3x": "cards/ranged/ranged_rare_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 3,
+   "element": "tree",
+   "base": "ranged_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_rare_3_rock",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_rare_3_rock.png",
+   "file_3x": "cards/ranged/ranged_rare_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "rare",
+   "variant": 3,
+   "element": "rock",
+   "base": "ranged_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_1_light",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_1_light.png",
+   "file_3x": "cards/ranged/ranged_epic_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 1,
+   "element": "light",
+   "base": "ranged_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_1_fire",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_1_fire.png",
+   "file_3x": "cards/ranged/ranged_epic_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 1,
+   "element": "fire",
+   "base": "ranged_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_1_dark",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_1_dark.png",
+   "file_3x": "cards/ranged/ranged_epic_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 1,
+   "element": "dark",
+   "base": "ranged_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_1_tree",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_1_tree.png",
+   "file_3x": "cards/ranged/ranged_epic_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 1,
+   "element": "tree",
+   "base": "ranged_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_1_rock",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_1_rock.png",
+   "file_3x": "cards/ranged/ranged_epic_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 1,
+   "element": "rock",
+   "base": "ranged_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_2_light",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_2_light.png",
+   "file_3x": "cards/ranged/ranged_epic_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 2,
+   "element": "light",
+   "base": "ranged_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_2_fire",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_2_fire.png",
+   "file_3x": "cards/ranged/ranged_epic_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 2,
+   "element": "fire",
+   "base": "ranged_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_2_dark",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_2_dark.png",
+   "file_3x": "cards/ranged/ranged_epic_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 2,
+   "element": "dark",
+   "base": "ranged_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_2_tree",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_2_tree.png",
+   "file_3x": "cards/ranged/ranged_epic_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 2,
+   "element": "tree",
+   "base": "ranged_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_2_rock",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_2_rock.png",
+   "file_3x": "cards/ranged/ranged_epic_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 2,
+   "element": "rock",
+   "base": "ranged_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_3_light",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_3_light.png",
+   "file_3x": "cards/ranged/ranged_epic_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 3,
+   "element": "light",
+   "base": "ranged_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_3_fire",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_3_fire.png",
+   "file_3x": "cards/ranged/ranged_epic_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 3,
+   "element": "fire",
+   "base": "ranged_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_3_dark",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_3_dark.png",
+   "file_3x": "cards/ranged/ranged_epic_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 3,
+   "element": "dark",
+   "base": "ranged_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_3_tree",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_3_tree.png",
+   "file_3x": "cards/ranged/ranged_epic_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 3,
+   "element": "tree",
+   "base": "ranged_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_epic_3_rock",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_epic_3_rock.png",
+   "file_3x": "cards/ranged/ranged_epic_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "epic",
+   "variant": 3,
+   "element": "rock",
+   "base": "ranged_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_1_light",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_1_light.png",
+   "file_3x": "cards/ranged/ranged_legendary_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "light",
+   "base": "ranged_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_1_fire",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_1_fire.png",
+   "file_3x": "cards/ranged/ranged_legendary_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "fire",
+   "base": "ranged_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_1_dark",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_1_dark.png",
+   "file_3x": "cards/ranged/ranged_legendary_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "dark",
+   "base": "ranged_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_1_tree",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_1_tree.png",
+   "file_3x": "cards/ranged/ranged_legendary_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "tree",
+   "base": "ranged_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_1_rock",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_1_rock.png",
+   "file_3x": "cards/ranged/ranged_legendary_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "rock",
+   "base": "ranged_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_2_light",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_2_light.png",
+   "file_3x": "cards/ranged/ranged_legendary_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "light",
+   "base": "ranged_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_2_fire",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_2_fire.png",
+   "file_3x": "cards/ranged/ranged_legendary_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "fire",
+   "base": "ranged_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_2_dark",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_2_dark.png",
+   "file_3x": "cards/ranged/ranged_legendary_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "dark",
+   "base": "ranged_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_2_tree",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_2_tree.png",
+   "file_3x": "cards/ranged/ranged_legendary_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "tree",
+   "base": "ranged_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_2_rock",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_2_rock.png",
+   "file_3x": "cards/ranged/ranged_legendary_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "rock",
+   "base": "ranged_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_3_light",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_3_light.png",
+   "file_3x": "cards/ranged/ranged_legendary_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "light",
+   "base": "ranged_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_3_fire",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_3_fire.png",
+   "file_3x": "cards/ranged/ranged_legendary_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "fire",
+   "base": "ranged_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_3_dark",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_3_dark.png",
+   "file_3x": "cards/ranged/ranged_legendary_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "dark",
+   "base": "ranged_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_3_tree",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_3_tree.png",
+   "file_3x": "cards/ranged/ranged_legendary_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "tree",
+   "base": "ranged_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_legendary_3_rock",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_legendary_3_rock.png",
+   "file_3x": "cards/ranged/ranged_legendary_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "rock",
+   "base": "ranged_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_1_light",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_1_light.png",
+   "file_3x": "cards/ranged/ranged_mythical_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "light",
+   "base": "ranged_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_1_fire",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_1_fire.png",
+   "file_3x": "cards/ranged/ranged_mythical_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "fire",
+   "base": "ranged_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_1_dark",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_1_dark.png",
+   "file_3x": "cards/ranged/ranged_mythical_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "dark",
+   "base": "ranged_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_1_tree",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_1_tree.png",
+   "file_3x": "cards/ranged/ranged_mythical_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "tree",
+   "base": "ranged_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_1_rock",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_1_rock.png",
+   "file_3x": "cards/ranged/ranged_mythical_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "rock",
+   "base": "ranged_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_2_light",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_2_light.png",
+   "file_3x": "cards/ranged/ranged_mythical_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "light",
+   "base": "ranged_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_2_fire",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_2_fire.png",
+   "file_3x": "cards/ranged/ranged_mythical_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "fire",
+   "base": "ranged_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_2_dark",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_2_dark.png",
+   "file_3x": "cards/ranged/ranged_mythical_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "dark",
+   "base": "ranged_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_2_tree",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_2_tree.png",
+   "file_3x": "cards/ranged/ranged_mythical_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "tree",
+   "base": "ranged_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_2_rock",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_2_rock.png",
+   "file_3x": "cards/ranged/ranged_mythical_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "rock",
+   "base": "ranged_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_3_light",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_3_light.png",
+   "file_3x": "cards/ranged/ranged_mythical_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "light",
+   "base": "ranged_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_3_fire",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_3_fire.png",
+   "file_3x": "cards/ranged/ranged_mythical_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "fire",
+   "base": "ranged_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_3_dark",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_3_dark.png",
+   "file_3x": "cards/ranged/ranged_mythical_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "dark",
+   "base": "ranged_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_3_tree",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_3_tree.png",
+   "file_3x": "cards/ranged/ranged_mythical_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "tree",
+   "base": "ranged_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "ranged_mythical_3_rock",
+   "group": "cards",
+   "file_1x": "cards/ranged/ranged_mythical_3_rock.png",
+   "file_3x": "cards/ranged/ranged_mythical_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "ranged",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "rock",
+   "base": "ranged_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_1_light",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_1_light.png",
+   "file_3x": "cards/healer/healer_rare_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 1,
+   "element": "light",
+   "base": "healer_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_1_fire",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_1_fire.png",
+   "file_3x": "cards/healer/healer_rare_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 1,
+   "element": "fire",
+   "base": "healer_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_1_dark",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_1_dark.png",
+   "file_3x": "cards/healer/healer_rare_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 1,
+   "element": "dark",
+   "base": "healer_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_1_tree",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_1_tree.png",
+   "file_3x": "cards/healer/healer_rare_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 1,
+   "element": "tree",
+   "base": "healer_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_1_rock",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_1_rock.png",
+   "file_3x": "cards/healer/healer_rare_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 1,
+   "element": "rock",
+   "base": "healer_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_2_light",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_2_light.png",
+   "file_3x": "cards/healer/healer_rare_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 2,
+   "element": "light",
+   "base": "healer_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_2_fire",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_2_fire.png",
+   "file_3x": "cards/healer/healer_rare_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 2,
+   "element": "fire",
+   "base": "healer_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_2_dark",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_2_dark.png",
+   "file_3x": "cards/healer/healer_rare_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 2,
+   "element": "dark",
+   "base": "healer_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_2_tree",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_2_tree.png",
+   "file_3x": "cards/healer/healer_rare_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 2,
+   "element": "tree",
+   "base": "healer_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_2_rock",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_2_rock.png",
+   "file_3x": "cards/healer/healer_rare_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 2,
+   "element": "rock",
+   "base": "healer_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_3_light",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_3_light.png",
+   "file_3x": "cards/healer/healer_rare_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 3,
+   "element": "light",
+   "base": "healer_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_3_fire",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_3_fire.png",
+   "file_3x": "cards/healer/healer_rare_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 3,
+   "element": "fire",
+   "base": "healer_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_3_dark",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_3_dark.png",
+   "file_3x": "cards/healer/healer_rare_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 3,
+   "element": "dark",
+   "base": "healer_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_3_tree",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_3_tree.png",
+   "file_3x": "cards/healer/healer_rare_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 3,
+   "element": "tree",
+   "base": "healer_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_rare_3_rock",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_rare_3_rock.png",
+   "file_3x": "cards/healer/healer_rare_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "rare",
+   "variant": 3,
+   "element": "rock",
+   "base": "healer_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_1_light",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_1_light.png",
+   "file_3x": "cards/healer/healer_epic_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 1,
+   "element": "light",
+   "base": "healer_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_1_fire",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_1_fire.png",
+   "file_3x": "cards/healer/healer_epic_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 1,
+   "element": "fire",
+   "base": "healer_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_1_dark",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_1_dark.png",
+   "file_3x": "cards/healer/healer_epic_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 1,
+   "element": "dark",
+   "base": "healer_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_1_tree",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_1_tree.png",
+   "file_3x": "cards/healer/healer_epic_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 1,
+   "element": "tree",
+   "base": "healer_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_1_rock",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_1_rock.png",
+   "file_3x": "cards/healer/healer_epic_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 1,
+   "element": "rock",
+   "base": "healer_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_2_light",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_2_light.png",
+   "file_3x": "cards/healer/healer_epic_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 2,
+   "element": "light",
+   "base": "healer_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_2_fire",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_2_fire.png",
+   "file_3x": "cards/healer/healer_epic_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 2,
+   "element": "fire",
+   "base": "healer_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_2_dark",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_2_dark.png",
+   "file_3x": "cards/healer/healer_epic_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 2,
+   "element": "dark",
+   "base": "healer_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_2_tree",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_2_tree.png",
+   "file_3x": "cards/healer/healer_epic_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 2,
+   "element": "tree",
+   "base": "healer_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_2_rock",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_2_rock.png",
+   "file_3x": "cards/healer/healer_epic_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 2,
+   "element": "rock",
+   "base": "healer_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_3_light",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_3_light.png",
+   "file_3x": "cards/healer/healer_epic_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 3,
+   "element": "light",
+   "base": "healer_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_3_fire",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_3_fire.png",
+   "file_3x": "cards/healer/healer_epic_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 3,
+   "element": "fire",
+   "base": "healer_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_3_dark",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_3_dark.png",
+   "file_3x": "cards/healer/healer_epic_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 3,
+   "element": "dark",
+   "base": "healer_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_3_tree",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_3_tree.png",
+   "file_3x": "cards/healer/healer_epic_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 3,
+   "element": "tree",
+   "base": "healer_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_epic_3_rock",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_epic_3_rock.png",
+   "file_3x": "cards/healer/healer_epic_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "epic",
+   "variant": 3,
+   "element": "rock",
+   "base": "healer_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_1_light",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_1_light.png",
+   "file_3x": "cards/healer/healer_legendary_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "light",
+   "base": "healer_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_1_fire",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_1_fire.png",
+   "file_3x": "cards/healer/healer_legendary_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "fire",
+   "base": "healer_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_1_dark",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_1_dark.png",
+   "file_3x": "cards/healer/healer_legendary_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "dark",
+   "base": "healer_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_1_tree",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_1_tree.png",
+   "file_3x": "cards/healer/healer_legendary_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "tree",
+   "base": "healer_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_1_rock",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_1_rock.png",
+   "file_3x": "cards/healer/healer_legendary_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "rock",
+   "base": "healer_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_2_light",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_2_light.png",
+   "file_3x": "cards/healer/healer_legendary_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "light",
+   "base": "healer_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_2_fire",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_2_fire.png",
+   "file_3x": "cards/healer/healer_legendary_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "fire",
+   "base": "healer_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_2_dark",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_2_dark.png",
+   "file_3x": "cards/healer/healer_legendary_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "dark",
+   "base": "healer_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_2_tree",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_2_tree.png",
+   "file_3x": "cards/healer/healer_legendary_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "tree",
+   "base": "healer_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_2_rock",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_2_rock.png",
+   "file_3x": "cards/healer/healer_legendary_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "rock",
+   "base": "healer_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_3_light",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_3_light.png",
+   "file_3x": "cards/healer/healer_legendary_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "light",
+   "base": "healer_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_3_fire",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_3_fire.png",
+   "file_3x": "cards/healer/healer_legendary_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "fire",
+   "base": "healer_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_3_dark",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_3_dark.png",
+   "file_3x": "cards/healer/healer_legendary_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "dark",
+   "base": "healer_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_3_tree",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_3_tree.png",
+   "file_3x": "cards/healer/healer_legendary_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "tree",
+   "base": "healer_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_legendary_3_rock",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_legendary_3_rock.png",
+   "file_3x": "cards/healer/healer_legendary_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "rock",
+   "base": "healer_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_1_light",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_1_light.png",
+   "file_3x": "cards/healer/healer_mythical_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "light",
+   "base": "healer_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_1_fire",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_1_fire.png",
+   "file_3x": "cards/healer/healer_mythical_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "fire",
+   "base": "healer_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_1_dark",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_1_dark.png",
+   "file_3x": "cards/healer/healer_mythical_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "dark",
+   "base": "healer_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_1_tree",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_1_tree.png",
+   "file_3x": "cards/healer/healer_mythical_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "tree",
+   "base": "healer_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_1_rock",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_1_rock.png",
+   "file_3x": "cards/healer/healer_mythical_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "rock",
+   "base": "healer_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_2_light",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_2_light.png",
+   "file_3x": "cards/healer/healer_mythical_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "light",
+   "base": "healer_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_2_fire",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_2_fire.png",
+   "file_3x": "cards/healer/healer_mythical_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "fire",
+   "base": "healer_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_2_dark",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_2_dark.png",
+   "file_3x": "cards/healer/healer_mythical_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "dark",
+   "base": "healer_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_2_tree",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_2_tree.png",
+   "file_3x": "cards/healer/healer_mythical_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "tree",
+   "base": "healer_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_2_rock",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_2_rock.png",
+   "file_3x": "cards/healer/healer_mythical_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "rock",
+   "base": "healer_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_3_light",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_3_light.png",
+   "file_3x": "cards/healer/healer_mythical_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "light",
+   "base": "healer_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_3_fire",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_3_fire.png",
+   "file_3x": "cards/healer/healer_mythical_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "fire",
+   "base": "healer_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_3_dark",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_3_dark.png",
+   "file_3x": "cards/healer/healer_mythical_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "dark",
+   "base": "healer_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_3_tree",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_3_tree.png",
+   "file_3x": "cards/healer/healer_mythical_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "tree",
+   "base": "healer_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "healer_mythical_3_rock",
+   "group": "cards",
+   "file_1x": "cards/healer/healer_mythical_3_rock.png",
+   "file_3x": "cards/healer/healer_mythical_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "healer",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "rock",
+   "base": "healer_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_1_light",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_1_light.png",
+   "file_3x": "cards/support/support_rare_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 1,
+   "element": "light",
+   "base": "support_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_1_fire",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_1_fire.png",
+   "file_3x": "cards/support/support_rare_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 1,
+   "element": "fire",
+   "base": "support_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_1_dark",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_1_dark.png",
+   "file_3x": "cards/support/support_rare_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 1,
+   "element": "dark",
+   "base": "support_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_1_tree",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_1_tree.png",
+   "file_3x": "cards/support/support_rare_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 1,
+   "element": "tree",
+   "base": "support_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_1_rock",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_1_rock.png",
+   "file_3x": "cards/support/support_rare_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 1,
+   "element": "rock",
+   "base": "support_rare_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_2_light",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_2_light.png",
+   "file_3x": "cards/support/support_rare_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 2,
+   "element": "light",
+   "base": "support_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_2_fire",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_2_fire.png",
+   "file_3x": "cards/support/support_rare_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 2,
+   "element": "fire",
+   "base": "support_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_2_dark",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_2_dark.png",
+   "file_3x": "cards/support/support_rare_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 2,
+   "element": "dark",
+   "base": "support_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_2_tree",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_2_tree.png",
+   "file_3x": "cards/support/support_rare_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 2,
+   "element": "tree",
+   "base": "support_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_2_rock",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_2_rock.png",
+   "file_3x": "cards/support/support_rare_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 2,
+   "element": "rock",
+   "base": "support_rare_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_3_light",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_3_light.png",
+   "file_3x": "cards/support/support_rare_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 3,
+   "element": "light",
+   "base": "support_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_3_fire",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_3_fire.png",
+   "file_3x": "cards/support/support_rare_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 3,
+   "element": "fire",
+   "base": "support_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_3_dark",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_3_dark.png",
+   "file_3x": "cards/support/support_rare_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 3,
+   "element": "dark",
+   "base": "support_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_3_tree",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_3_tree.png",
+   "file_3x": "cards/support/support_rare_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 3,
+   "element": "tree",
+   "base": "support_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_rare_3_rock",
+   "group": "cards",
+   "file_1x": "cards/support/support_rare_3_rock.png",
+   "file_3x": "cards/support/support_rare_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "rare",
+   "variant": 3,
+   "element": "rock",
+   "base": "support_rare_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_1_light",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_1_light.png",
+   "file_3x": "cards/support/support_epic_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 1,
+   "element": "light",
+   "base": "support_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_1_fire",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_1_fire.png",
+   "file_3x": "cards/support/support_epic_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 1,
+   "element": "fire",
+   "base": "support_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_1_dark",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_1_dark.png",
+   "file_3x": "cards/support/support_epic_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 1,
+   "element": "dark",
+   "base": "support_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_1_tree",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_1_tree.png",
+   "file_3x": "cards/support/support_epic_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 1,
+   "element": "tree",
+   "base": "support_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_1_rock",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_1_rock.png",
+   "file_3x": "cards/support/support_epic_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 1,
+   "element": "rock",
+   "base": "support_epic_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_2_light",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_2_light.png",
+   "file_3x": "cards/support/support_epic_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 2,
+   "element": "light",
+   "base": "support_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_2_fire",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_2_fire.png",
+   "file_3x": "cards/support/support_epic_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 2,
+   "element": "fire",
+   "base": "support_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_2_dark",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_2_dark.png",
+   "file_3x": "cards/support/support_epic_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 2,
+   "element": "dark",
+   "base": "support_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_2_tree",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_2_tree.png",
+   "file_3x": "cards/support/support_epic_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 2,
+   "element": "tree",
+   "base": "support_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_2_rock",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_2_rock.png",
+   "file_3x": "cards/support/support_epic_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 2,
+   "element": "rock",
+   "base": "support_epic_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_3_light",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_3_light.png",
+   "file_3x": "cards/support/support_epic_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 3,
+   "element": "light",
+   "base": "support_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_3_fire",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_3_fire.png",
+   "file_3x": "cards/support/support_epic_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 3,
+   "element": "fire",
+   "base": "support_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_3_dark",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_3_dark.png",
+   "file_3x": "cards/support/support_epic_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 3,
+   "element": "dark",
+   "base": "support_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_3_tree",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_3_tree.png",
+   "file_3x": "cards/support/support_epic_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 3,
+   "element": "tree",
+   "base": "support_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_epic_3_rock",
+   "group": "cards",
+   "file_1x": "cards/support/support_epic_3_rock.png",
+   "file_3x": "cards/support/support_epic_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "epic",
+   "variant": 3,
+   "element": "rock",
+   "base": "support_epic_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_1_light",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_1_light.png",
+   "file_3x": "cards/support/support_legendary_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "light",
+   "base": "support_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_1_fire",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_1_fire.png",
+   "file_3x": "cards/support/support_legendary_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "fire",
+   "base": "support_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_1_dark",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_1_dark.png",
+   "file_3x": "cards/support/support_legendary_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "dark",
+   "base": "support_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_1_tree",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_1_tree.png",
+   "file_3x": "cards/support/support_legendary_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "tree",
+   "base": "support_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_1_rock",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_1_rock.png",
+   "file_3x": "cards/support/support_legendary_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 1,
+   "element": "rock",
+   "base": "support_legendary_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_2_light",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_2_light.png",
+   "file_3x": "cards/support/support_legendary_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "light",
+   "base": "support_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_2_fire",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_2_fire.png",
+   "file_3x": "cards/support/support_legendary_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "fire",
+   "base": "support_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_2_dark",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_2_dark.png",
+   "file_3x": "cards/support/support_legendary_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "dark",
+   "base": "support_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_2_tree",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_2_tree.png",
+   "file_3x": "cards/support/support_legendary_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "tree",
+   "base": "support_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_2_rock",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_2_rock.png",
+   "file_3x": "cards/support/support_legendary_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 2,
+   "element": "rock",
+   "base": "support_legendary_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_3_light",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_3_light.png",
+   "file_3x": "cards/support/support_legendary_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "light",
+   "base": "support_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_3_fire",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_3_fire.png",
+   "file_3x": "cards/support/support_legendary_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "fire",
+   "base": "support_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_3_dark",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_3_dark.png",
+   "file_3x": "cards/support/support_legendary_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "dark",
+   "base": "support_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_3_tree",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_3_tree.png",
+   "file_3x": "cards/support/support_legendary_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "tree",
+   "base": "support_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_legendary_3_rock",
+   "group": "cards",
+   "file_1x": "cards/support/support_legendary_3_rock.png",
+   "file_3x": "cards/support/support_legendary_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "legendary",
+   "variant": 3,
+   "element": "rock",
+   "base": "support_legendary_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_1_light",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_1_light.png",
+   "file_3x": "cards/support/support_mythical_1_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "light",
+   "base": "support_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_1_fire",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_1_fire.png",
+   "file_3x": "cards/support/support_mythical_1_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "fire",
+   "base": "support_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_1_dark",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_1_dark.png",
+   "file_3x": "cards/support/support_mythical_1_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "dark",
+   "base": "support_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_1_tree",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_1_tree.png",
+   "file_3x": "cards/support/support_mythical_1_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "tree",
+   "base": "support_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_1_rock",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_1_rock.png",
+   "file_3x": "cards/support/support_mythical_1_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 1,
+   "element": "rock",
+   "base": "support_mythical_1",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_2_light",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_2_light.png",
+   "file_3x": "cards/support/support_mythical_2_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "light",
+   "base": "support_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_2_fire",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_2_fire.png",
+   "file_3x": "cards/support/support_mythical_2_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "fire",
+   "base": "support_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_2_dark",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_2_dark.png",
+   "file_3x": "cards/support/support_mythical_2_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "dark",
+   "base": "support_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_2_tree",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_2_tree.png",
+   "file_3x": "cards/support/support_mythical_2_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "tree",
+   "base": "support_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_2_rock",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_2_rock.png",
+   "file_3x": "cards/support/support_mythical_2_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 2,
+   "element": "rock",
+   "base": "support_mythical_2",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_3_light",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_3_light.png",
+   "file_3x": "cards/support/support_mythical_3_light_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "light",
+   "base": "support_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_3_fire",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_3_fire.png",
+   "file_3x": "cards/support/support_mythical_3_fire_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "fire",
+   "base": "support_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_3_dark",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_3_dark.png",
+   "file_3x": "cards/support/support_mythical_3_dark_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "dark",
+   "base": "support_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_3_tree",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_3_tree.png",
+   "file_3x": "cards/support/support_mythical_3_tree_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "tree",
+   "base": "support_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "support_mythical_3_rock",
+   "group": "cards",
+   "file_1x": "cards/support/support_mythical_3_rock.png",
+   "file_3x": "cards/support/support_mythical_3_rock_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "type": "support",
+   "tier": "mythical",
+   "variant": 3,
+   "element": "rock",
+   "base": "support_mythical_3",
+   "native": "24x24"
+  },
+  {
+   "id": "l1_small",
+   "group": "enemies",
+   "file_1x": "enemies/level1_crypt/l1_small.png",
+   "file_3x": "enemies/level1_crypt/l1_small_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "level": 1,
+   "level_name": "Chapel Crypt",
+   "enemy_type": "small",
+   "native": "16x16",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l1_fast",
+   "group": "enemies",
+   "file_1x": "enemies/level1_crypt/l1_fast.png",
+   "file_3x": "enemies/level1_crypt/l1_fast_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "level": 1,
+   "level_name": "Chapel Crypt",
+   "enemy_type": "fast",
+   "native": "16x16",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l1_tanky",
+   "group": "enemies",
+   "file_1x": "enemies/level1_crypt/l1_tanky.png",
+   "file_3x": "enemies/level1_crypt/l1_tanky_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "x": 24,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "level": 1,
+   "level_name": "Chapel Crypt",
+   "enemy_type": "tanky",
+   "native": "24x24",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l1_longrange",
+   "group": "enemies",
+   "file_1x": "enemies/level1_crypt/l1_longrange.png",
+   "file_3x": "enemies/level1_crypt/l1_longrange_3x.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "x": 20,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    }
+   ],
+   "level": 1,
+   "level_name": "Chapel Crypt",
+   "enemy_type": "longrange",
+   "native": "20x20",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l1_gold",
+   "group": "enemies",
+   "file_1x": "enemies/level1_crypt/l1_gold.png",
+   "file_3x": "enemies/level1_crypt/l1_gold_3x.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "x": 20,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    }
+   ],
+   "level": 1,
+   "level_name": "Chapel Crypt",
+   "enemy_type": "gold",
+   "native": "20x20",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l1_mechanic_snuffer",
+   "group": "enemies",
+   "file_1x": "enemies/level1_crypt/l1_mechanic_snuffer.png",
+   "file_3x": "enemies/level1_crypt/l1_mechanic_snuffer_3x.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "x": 20,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    }
+   ],
+   "level": 1,
+   "level_name": "Chapel Crypt",
+   "enemy_type": "mechanic",
+   "native": "20x20",
+   "animation": [
+    "move_a",
+    "move_b"
+   ],
+   "mechanic": "Candle-snuffer wraith (iron shears dim arena candle rings)"
+  },
+  {
+   "id": "l2_small",
+   "group": "enemies",
+   "file_1x": "enemies/level2_belfry/l2_small.png",
+   "file_3x": "enemies/level2_belfry/l2_small_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "level": 2,
+   "level_name": "Rime Belfry",
+   "enemy_type": "small",
+   "native": "16x16",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l2_fast",
+   "group": "enemies",
+   "file_1x": "enemies/level2_belfry/l2_fast.png",
+   "file_3x": "enemies/level2_belfry/l2_fast_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "level": 2,
+   "level_name": "Rime Belfry",
+   "enemy_type": "fast",
+   "native": "16x16",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l2_tanky",
+   "group": "enemies",
+   "file_1x": "enemies/level2_belfry/l2_tanky.png",
+   "file_3x": "enemies/level2_belfry/l2_tanky_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "x": 24,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "level": 2,
+   "level_name": "Rime Belfry",
+   "enemy_type": "tanky",
+   "native": "24x24",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l2_longrange",
+   "group": "enemies",
+   "file_1x": "enemies/level2_belfry/l2_longrange.png",
+   "file_3x": "enemies/level2_belfry/l2_longrange_3x.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "x": 20,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    }
+   ],
+   "level": 2,
+   "level_name": "Rime Belfry",
+   "enemy_type": "longrange",
+   "native": "20x20",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l2_gold",
+   "group": "enemies",
+   "file_1x": "enemies/level2_belfry/l2_gold.png",
+   "file_3x": "enemies/level2_belfry/l2_gold_3x.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "x": 20,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    }
+   ],
+   "level": 2,
+   "level_name": "Rime Belfry",
+   "enemy_type": "gold",
+   "native": "20x20",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l2_mechanic_bell_acolyte",
+   "group": "enemies",
+   "file_1x": "enemies/level2_belfry/l2_mechanic_bell_acolyte.png",
+   "file_3x": "enemies/level2_belfry/l2_mechanic_bell_acolyte_3x.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "x": 20,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    }
+   ],
+   "level": 2,
+   "level_name": "Rime Belfry",
+   "enemy_type": "mechanic",
+   "native": "20x20",
+   "animation": [
+    "move_a",
+    "move_b"
+   ],
+   "mechanic": "Frost-bell acolyte (#68c8f8 chime lays ice zones that slow cursor cooldown)"
+  },
+  {
+   "id": "l3_small",
+   "group": "enemies",
+   "file_1x": "enemies/level3_bastion/l3_small.png",
+   "file_3x": "enemies/level3_bastion/l3_small_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "level": 3,
+   "level_name": "Obsidian Bastion",
+   "enemy_type": "small",
+   "native": "16x16",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l3_fast",
+   "group": "enemies",
+   "file_1x": "enemies/level3_bastion/l3_fast.png",
+   "file_3x": "enemies/level3_bastion/l3_fast_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    },
+    {
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "level": 3,
+   "level_name": "Obsidian Bastion",
+   "enemy_type": "fast",
+   "native": "16x16",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l3_tanky",
+   "group": "enemies",
+   "file_1x": "enemies/level3_bastion/l3_tanky.png",
+   "file_3x": "enemies/level3_bastion/l3_tanky_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    },
+    {
+     "x": 24,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "level": 3,
+   "level_name": "Obsidian Bastion",
+   "enemy_type": "tanky",
+   "native": "24x24",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l3_longrange",
+   "group": "enemies",
+   "file_1x": "enemies/level3_bastion/l3_longrange.png",
+   "file_3x": "enemies/level3_bastion/l3_longrange_3x.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "x": 20,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    }
+   ],
+   "level": 3,
+   "level_name": "Obsidian Bastion",
+   "enemy_type": "longrange",
+   "native": "20x20",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l3_gold",
+   "group": "enemies",
+   "file_1x": "enemies/level3_bastion/l3_gold.png",
+   "file_3x": "enemies/level3_bastion/l3_gold_3x.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "x": 20,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    }
+   ],
+   "level": 3,
+   "level_name": "Obsidian Bastion",
+   "enemy_type": "gold",
+   "native": "20x20",
+   "animation": [
+    "move_a",
+    "move_b"
+   ]
+  },
+  {
+   "id": "l3_mechanic_mason_golem",
+   "group": "enemies",
+   "file_1x": "enemies/level3_bastion/l3_mechanic_mason_golem.png",
+   "file_3x": "enemies/level3_bastion/l3_mechanic_mason_golem_3x.png",
+   "frame_size": {
+    "w": 20,
+    "h": 20
+   },
+   "frames": 2,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "x": 20,
+     "y": 0,
+     "w": 20,
+     "h": 20
+    }
+   ],
+   "level": 3,
+   "level_name": "Obsidian Bastion",
+   "enemy_type": "mechanic",
+   "native": "20x20",
+   "animation": [
+    "move_a",
+    "move_b"
+   ],
+   "mechanic": "Mason golem (#b8a898 monolith slab plants wards that block ranged shots)"
+  },
+  {
+   "id": "boss_l1_ashen_deacon",
+   "group": "bosses",
+   "file_1x": "bosses/boss_l1_ashen_deacon.png",
+   "file_3x": "bosses/boss_l1_ashen_deacon_3x.png",
+   "frame_size": {
+    "w": 32,
+    "h": 32
+   },
+   "frames": 3,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "x": 32,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "x": 64,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "level": 1,
+   "level_name": "Chapel Crypt",
+   "boss": "Ashen Deacon",
+   "native": "32x32",
+   "animation": [
+    "idle",
+    "telegraph",
+    "cast"
+   ]
+  },
+  {
+   "id": "boss_l2_bell_keeper_warden",
+   "group": "bosses",
+   "file_1x": "bosses/boss_l2_bell_keeper_warden.png",
+   "file_3x": "bosses/boss_l2_bell_keeper_warden_3x.png",
+   "frame_size": {
+    "w": 32,
+    "h": 32
+   },
+   "frames": 3,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "x": 32,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "x": 64,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "level": 2,
+   "level_name": "Rime Belfry",
+   "boss": "Bell-Keeper Warden",
+   "native": "32x32",
+   "animation": [
+    "idle",
+    "telegraph",
+    "cast"
+   ]
+  },
+  {
+   "id": "boss_l3_sovereign_of_vaults",
+   "group": "bosses",
+   "file_1x": "bosses/boss_l3_sovereign_of_vaults.png",
+   "file_3x": "bosses/boss_l3_sovereign_of_vaults_3x.png",
+   "frame_size": {
+    "w": 32,
+    "h": 32
+   },
+   "frames": 3,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "x": 32,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    },
+    {
+     "x": 64,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "level": 3,
+   "level_name": "Obsidian Bastion",
+   "boss": "Sovereign of Vaults",
+   "native": "32x32",
+   "animation": [
+    "idle",
+    "telegraph",
+    "cast"
+   ]
+  },
+  {
+   "id": "tower_stage_1",
+   "group": "tower",
+   "file_1x": "tower/tower_stage_1.png",
+   "file_3x": "tower/tower_stage_1_3x.png",
+   "frame_size": {
+    "w": 96,
+    "h": 96
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 96,
+     "h": 96
+    }
+   ],
+   "stage": 1,
+   "core_native": "32x32",
+   "canvas": "96x96",
+   "sockets": 7,
+   "socket_size": "24x24"
+  },
+  {
+   "id": "tower_stage_2",
+   "group": "tower",
+   "file_1x": "tower/tower_stage_2.png",
+   "file_3x": "tower/tower_stage_2_3x.png",
+   "frame_size": {
+    "w": 96,
+    "h": 96
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 96,
+     "h": 96
+    }
+   ],
+   "stage": 2,
+   "core_native": "32x32",
+   "canvas": "96x96",
+   "sockets": 7,
+   "socket_size": "24x24"
+  },
+  {
+   "id": "tower_stage_3",
+   "group": "tower",
+   "file_1x": "tower/tower_stage_3.png",
+   "file_3x": "tower/tower_stage_3_3x.png",
+   "frame_size": {
+    "w": 96,
+    "h": 96
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 96,
+     "h": 96
+    }
+   ],
+   "stage": 3,
+   "core_native": "32x32",
+   "canvas": "96x96",
+   "sockets": 7,
+   "socket_size": "24x24"
+  },
+  {
+   "id": "tower_stage_4",
+   "group": "tower",
+   "file_1x": "tower/tower_stage_4.png",
+   "file_3x": "tower/tower_stage_4_3x.png",
+   "frame_size": {
+    "w": 96,
+    "h": 96
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 96,
+     "h": 96
+    }
+   ],
+   "stage": 4,
+   "core_native": "32x32",
+   "canvas": "96x96",
+   "sockets": 7,
+   "socket_size": "24x24"
+  },
+  {
+   "id": "cursor_ready",
+   "group": "cursor",
+   "file_1x": "cursor/cursor_ready.png",
+   "file_3x": "cursor/cursor_ready_3x.png",
+   "frame_size": {
+    "w": 64,
+    "h": 64
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 64,
+     "h": 64
+    }
+   ],
+   "state": "ready",
+   "native": "64x64"
+  },
+  {
+   "id": "cursor_cooldown",
+   "group": "cursor",
+   "file_1x": "cursor/cursor_cooldown.png",
+   "file_3x": "cursor/cursor_cooldown_3x.png",
+   "frame_size": {
+    "w": 64,
+    "h": 64
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 64,
+     "h": 64
+    }
+   ],
+   "state": "cooldown",
+   "native": "64x64"
+  },
+  {
+   "id": "cursor_burst",
+   "group": "cursor",
+   "file_1x": "cursor/cursor_burst.png",
+   "file_3x": "cursor/cursor_burst_3x.png",
+   "frame_size": {
+    "w": 64,
+    "h": 64
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 64,
+     "h": 64
+    }
+   ],
+   "state": "burst",
+   "native": "64x64"
+  },
+  {
+   "id": "floor_spikes_1",
+   "group": "props",
+   "file_1x": "props/floor_spikes/floor_spikes_1.png",
+   "file_3x": "props/floor_spikes/floor_spikes_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "floor_spikes",
+   "variant": 1,
+   "native": "16x16"
+  },
+  {
+   "id": "floor_spikes_2",
+   "group": "props",
+   "file_1x": "props/floor_spikes/floor_spikes_2.png",
+   "file_3x": "props/floor_spikes/floor_spikes_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "floor_spikes",
+   "variant": 2,
+   "native": "16x16"
+  },
+  {
+   "id": "floor_spikes_3",
+   "group": "props",
+   "file_1x": "props/floor_spikes/floor_spikes_3.png",
+   "file_3x": "props/floor_spikes/floor_spikes_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "floor_spikes",
+   "variant": 3,
+   "native": "16x16"
+  },
+  {
+   "id": "wall_spikes_1",
+   "group": "props",
+   "file_1x": "props/wall_spikes/wall_spikes_1.png",
+   "file_3x": "props/wall_spikes/wall_spikes_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "wall_spikes",
+   "variant": 1,
+   "native": "16x16"
+  },
+  {
+   "id": "wall_spikes_2",
+   "group": "props",
+   "file_1x": "props/wall_spikes/wall_spikes_2.png",
+   "file_3x": "props/wall_spikes/wall_spikes_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "wall_spikes",
+   "variant": 2,
+   "native": "16x16"
+  },
+  {
+   "id": "wall_spikes_3",
+   "group": "props",
+   "file_1x": "props/wall_spikes/wall_spikes_3.png",
+   "file_3x": "props/wall_spikes/wall_spikes_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "wall_spikes",
+   "variant": 3,
+   "native": "16x16"
+  },
+  {
+   "id": "candles_1",
+   "group": "props",
+   "file_1x": "props/candles/candles_1.png",
+   "file_3x": "props/candles/candles_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "candles",
+   "variant": 1,
+   "native": "16x16"
+  },
+  {
+   "id": "candles_2",
+   "group": "props",
+   "file_1x": "props/candles/candles_2.png",
+   "file_3x": "props/candles/candles_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "candles",
+   "variant": 2,
+   "native": "16x16"
+  },
+  {
+   "id": "candles_3",
+   "group": "props",
+   "file_1x": "props/candles/candles_3.png",
+   "file_3x": "props/candles/candles_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "candles",
+   "variant": 3,
+   "native": "16x16"
+  },
+  {
+   "id": "barricades_1",
+   "group": "props",
+   "file_1x": "props/barricades/barricades_1.png",
+   "file_3x": "props/barricades/barricades_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "barricades",
+   "variant": 1,
+   "native": "16x16"
+  },
+  {
+   "id": "barricades_2",
+   "group": "props",
+   "file_1x": "props/barricades/barricades_2.png",
+   "file_3x": "props/barricades/barricades_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "barricades",
+   "variant": 2,
+   "native": "16x16"
+  },
+  {
+   "id": "barricades_3",
+   "group": "props",
+   "file_1x": "props/barricades/barricades_3.png",
+   "file_3x": "props/barricades/barricades_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "barricades",
+   "variant": 3,
+   "native": "16x16"
+  },
+  {
+   "id": "totems_1",
+   "group": "props",
+   "file_1x": "props/totems/totems_1.png",
+   "file_3x": "props/totems/totems_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "totems",
+   "variant": 1,
+   "native": "16x16"
+  },
+  {
+   "id": "totems_2",
+   "group": "props",
+   "file_1x": "props/totems/totems_2.png",
+   "file_3x": "props/totems/totems_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "totems",
+   "variant": 2,
+   "native": "16x16"
+  },
+  {
+   "id": "totems_3",
+   "group": "props",
+   "file_1x": "props/totems/totems_3.png",
+   "file_3x": "props/totems/totems_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "totems",
+   "variant": 3,
+   "native": "16x16"
+  },
+  {
+   "id": "obelisks_1",
+   "group": "props",
+   "file_1x": "props/obelisks/obelisks_1.png",
+   "file_3x": "props/obelisks/obelisks_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "obelisks",
+   "variant": 1,
+   "native": "16x16"
+  },
+  {
+   "id": "obelisks_2",
+   "group": "props",
+   "file_1x": "props/obelisks/obelisks_2.png",
+   "file_3x": "props/obelisks/obelisks_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "obelisks",
+   "variant": 2,
+   "native": "16x16"
+  },
+  {
+   "id": "obelisks_3",
+   "group": "props",
+   "file_1x": "props/obelisks/obelisks_3.png",
+   "file_3x": "props/obelisks/obelisks_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "obelisks",
+   "variant": 3,
+   "native": "16x16"
+  },
+  {
+   "id": "rune_tiles_1",
+   "group": "props",
+   "file_1x": "props/rune_tiles/rune_tiles_1.png",
+   "file_3x": "props/rune_tiles/rune_tiles_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "rune_tiles",
+   "variant": 1,
+   "native": "16x16"
+  },
+  {
+   "id": "rune_tiles_2",
+   "group": "props",
+   "file_1x": "props/rune_tiles/rune_tiles_2.png",
+   "file_3x": "props/rune_tiles/rune_tiles_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "rune_tiles",
+   "variant": 2,
+   "native": "16x16"
+  },
+  {
+   "id": "rune_tiles_3",
+   "group": "props",
+   "file_1x": "props/rune_tiles/rune_tiles_3.png",
+   "file_3x": "props/rune_tiles/rune_tiles_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "rune_tiles",
+   "variant": 3,
+   "native": "16x16"
+  },
+  {
+   "id": "chests_1",
+   "group": "props",
+   "file_1x": "props/chests/chests_1.png",
+   "file_3x": "props/chests/chests_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "chests",
+   "variant": 1,
+   "native": "16x16"
+  },
+  {
+   "id": "chests_2",
+   "group": "props",
+   "file_1x": "props/chests/chests_2.png",
+   "file_3x": "props/chests/chests_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "chests",
+   "variant": 2,
+   "native": "16x16"
+  },
+  {
+   "id": "chests_3",
+   "group": "props",
+   "file_1x": "props/chests/chests_3.png",
+   "file_3x": "props/chests/chests_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "chests",
+   "variant": 3,
+   "native": "16x16"
+  },
+  {
+   "id": "coin_piles_1",
+   "group": "props",
+   "file_1x": "props/coin_piles/coin_piles_1.png",
+   "file_3x": "props/coin_piles/coin_piles_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "coin_piles",
+   "variant": 1,
+   "native": "16x16"
+  },
+  {
+   "id": "coin_piles_2",
+   "group": "props",
+   "file_1x": "props/coin_piles/coin_piles_2.png",
+   "file_3x": "props/coin_piles/coin_piles_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "coin_piles",
+   "variant": 2,
+   "native": "16x16"
+  },
+  {
+   "id": "coin_piles_3",
+   "group": "props",
+   "file_1x": "props/coin_piles/coin_piles_3.png",
+   "file_3x": "props/coin_piles/coin_piles_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "coin_piles",
+   "variant": 3,
+   "native": "16x16"
+  },
+  {
+   "id": "rubble_1",
+   "group": "props",
+   "file_1x": "props/rubble/rubble_1.png",
+   "file_3x": "props/rubble/rubble_1_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "rubble",
+   "variant": 1,
+   "native": "16x16"
+  },
+  {
+   "id": "rubble_2",
+   "group": "props",
+   "file_1x": "props/rubble/rubble_2.png",
+   "file_3x": "props/rubble/rubble_2_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "rubble",
+   "variant": 2,
+   "native": "16x16"
+  },
+  {
+   "id": "rubble_3",
+   "group": "props",
+   "file_1x": "props/rubble/rubble_3.png",
+   "file_3x": "props/rubble/rubble_3_3x.png",
+   "frame_size": {
+    "w": 16,
+    "h": 16
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16
+    }
+   ],
+   "prop": "rubble",
+   "variant": 3,
+   "native": "16x16"
+  },
+  {
+   "id": "slot_inactive",
+   "group": "ui_frames",
+   "file_1x": "ui/frames/slot_inactive.png",
+   "file_3x": "ui/frames/slot_inactive_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "native": "24x24"
+  },
+  {
+   "id": "slot_hover",
+   "group": "ui_frames",
+   "file_1x": "ui/frames/slot_hover.png",
+   "file_3x": "ui/frames/slot_hover_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "native": "24x24"
+  },
+  {
+   "id": "slot_selected_gold",
+   "group": "ui_frames",
+   "file_1x": "ui/frames/slot_selected_gold.png",
+   "file_3x": "ui/frames/slot_selected_gold_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "native": "24x24"
+  },
+  {
+   "id": "plaque_landmark",
+   "group": "ui_frames",
+   "file_1x": "ui/frames/plaque_landmark.png",
+   "file_3x": "ui/frames/plaque_landmark_3x.png",
+   "frame_size": {
+    "w": 32,
+    "h": 32
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32
+    }
+   ],
+   "native": "32x32"
+  },
+  {
+   "id": "tooltip_box",
+   "group": "ui_frames",
+   "file_1x": "ui/frames/tooltip_box.png",
+   "file_3x": "ui/frames/tooltip_box_3x.png",
+   "frame_size": {
+    "w": 64,
+    "h": 32
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 64,
+     "h": 32
+    }
+   ],
+   "native": "64x32"
+  },
+  {
+   "id": "panel_dark",
+   "group": "ui_frames",
+   "file_1x": "ui/frames/panel_dark.png",
+   "file_3x": "ui/frames/panel_dark_3x.png",
+   "frame_size": {
+    "w": 64,
+    "h": 48
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 64,
+     "h": 48
+    }
+   ],
+   "native": "64x48"
+  },
+  {
+   "id": "cta_primary",
+   "group": "ui_buttons",
+   "file_1x": "ui/buttons/cta_primary.png",
+   "file_3x": "ui/buttons/cta_primary_3x.png",
+   "frame_size": {
+    "w": 96,
+    "h": 20
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 96,
+     "h": 20
+    }
+   ],
+   "native": "96x20"
+  },
+  {
+   "id": "tab_active",
+   "group": "ui_buttons",
+   "file_1x": "ui/buttons/tab_active.png",
+   "file_3x": "ui/buttons/tab_active_3x.png",
+   "frame_size": {
+    "w": 48,
+    "h": 14
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 14
+    }
+   ],
+   "native": "48x14"
+  },
+  {
+   "id": "tab_inactive",
+   "group": "ui_buttons",
+   "file_1x": "ui/buttons/tab_inactive.png",
+   "file_3x": "ui/buttons/tab_inactive_3x.png",
+   "frame_size": {
+    "w": 48,
+    "h": 14
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 48,
+     "h": 14
+    }
+   ],
+   "native": "48x14"
+  },
+  {
+   "id": "bar_hp",
+   "group": "ui_bars",
+   "file_1x": "ui/bars/bar_hp.png",
+   "file_3x": "ui/bars/bar_hp_3x.png",
+   "frame_size": {
+    "w": 80,
+    "h": 10
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 80,
+     "h": 10
+    }
+   ],
+   "native": "80x10"
+  },
+  {
+   "id": "bar_cooldown",
+   "group": "ui_bars",
+   "file_1x": "ui/bars/bar_cooldown.png",
+   "file_3x": "ui/bars/bar_cooldown_3x.png",
+   "frame_size": {
+    "w": 80,
+    "h": 10
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 80,
+     "h": 10
+    }
+   ],
+   "native": "80x10"
+  },
+  {
+   "id": "bar_xp",
+   "group": "ui_bars",
+   "file_1x": "ui/bars/bar_xp.png",
+   "file_3x": "ui/bars/bar_xp_3x.png",
+   "frame_size": {
+    "w": 80,
+    "h": 10
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 80,
+     "h": 10
+    }
+   ],
+   "native": "80x10"
+  },
+  {
+   "id": "badge_light",
+   "group": "ui_badges",
+   "file_1x": "ui/badges/badge_light.png",
+   "file_3x": "ui/badges/badge_light_3x.png",
+   "frame_size": {
+    "w": 7,
+    "h": 7
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 7,
+     "h": 7
+    }
+   ],
+   "native": "7x7"
+  },
+  {
+   "id": "badge_fire",
+   "group": "ui_badges",
+   "file_1x": "ui/badges/badge_fire.png",
+   "file_3x": "ui/badges/badge_fire_3x.png",
+   "frame_size": {
+    "w": 7,
+    "h": 7
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 7,
+     "h": 7
+    }
+   ],
+   "native": "7x7"
+  },
+  {
+   "id": "badge_dark",
+   "group": "ui_badges",
+   "file_1x": "ui/badges/badge_dark.png",
+   "file_3x": "ui/badges/badge_dark_3x.png",
+   "frame_size": {
+    "w": 7,
+    "h": 7
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 7,
+     "h": 7
+    }
+   ],
+   "native": "7x7"
+  },
+  {
+   "id": "badge_tree",
+   "group": "ui_badges",
+   "file_1x": "ui/badges/badge_tree.png",
+   "file_3x": "ui/badges/badge_tree_3x.png",
+   "frame_size": {
+    "w": 7,
+    "h": 7
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 7,
+     "h": 7
+    }
+   ],
+   "native": "7x7"
+  },
+  {
+   "id": "badge_rock",
+   "group": "ui_badges",
+   "file_1x": "ui/badges/badge_rock.png",
+   "file_3x": "ui/badges/badge_rock_3x.png",
+   "frame_size": {
+    "w": 7,
+    "h": 7
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 7,
+     "h": 7
+    }
+   ],
+   "native": "7x7"
+  },
+  {
+   "id": "coin",
+   "group": "ui_currency",
+   "file_1x": "ui/currency/coin.png",
+   "file_3x": "ui/currency/coin_3x.png",
+   "frame_size": {
+    "w": 10,
+    "h": 10
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 10,
+     "h": 10
+    }
+   ],
+   "native": "10x10"
+  },
+  {
+   "id": "crown",
+   "group": "ui_currency",
+   "file_1x": "ui/currency/crown.png",
+   "file_3x": "ui/currency/crown_3x.png",
+   "frame_size": {
+    "w": 10,
+    "h": 10
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 10,
+     "h": 10
+    }
+   ],
+   "native": "10x10"
+  },
+  {
+   "id": "shard",
+   "group": "ui_currency",
+   "file_1x": "ui/currency/shard.png",
+   "file_3x": "ui/currency/shard_3x.png",
+   "frame_size": {
+    "w": 10,
+    "h": 10
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 10,
+     "h": 10
+    }
+   ],
+   "native": "10x10"
+  },
+  {
+   "id": "square_C_damage",
+   "group": "skill_nodes",
+   "file_1x": "skill_tree/nodes/square_C_damage.png",
+   "file_3x": "skill_tree/nodes/square_C_damage_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "shape": "square",
+   "branch_color": "crimson",
+   "branch": "C_damage",
+   "native": "24x24"
+  },
+  {
+   "id": "diamond_C_damage",
+   "group": "skill_nodes",
+   "file_1x": "skill_tree/nodes/diamond_C_damage.png",
+   "file_3x": "skill_tree/nodes/diamond_C_damage_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "shape": "diamond",
+   "branch_color": "crimson",
+   "branch": "C_damage",
+   "native": "24x24"
+  },
+  {
+   "id": "square_A_tower",
+   "group": "skill_nodes",
+   "file_1x": "skill_tree/nodes/square_A_tower.png",
+   "file_3x": "skill_tree/nodes/square_A_tower_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "shape": "square",
+   "branch_color": "bastion",
+   "branch": "A_tower",
+   "native": "24x24"
+  },
+  {
+   "id": "diamond_A_tower",
+   "group": "skill_nodes",
+   "file_1x": "skill_tree/nodes/diamond_A_tower.png",
+   "file_3x": "skill_tree/nodes/diamond_A_tower_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "shape": "diamond",
+   "branch_color": "bastion",
+   "branch": "A_tower",
+   "native": "24x24"
+  },
+  {
+   "id": "square_D_soldiers",
+   "group": "skill_nodes",
+   "file_1x": "skill_tree/nodes/square_D_soldiers.png",
+   "file_3x": "skill_tree/nodes/square_D_soldiers_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "shape": "square",
+   "branch_color": "mine",
+   "branch": "D_soldiers",
+   "native": "24x24"
+  },
+  {
+   "id": "diamond_D_soldiers",
+   "group": "skill_nodes",
+   "file_1x": "skill_tree/nodes/diamond_D_soldiers.png",
+   "file_3x": "skill_tree/nodes/diamond_D_soldiers_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "shape": "diamond",
+   "branch_color": "mine",
+   "branch": "D_soldiers",
+   "native": "24x24"
+  },
+  {
+   "id": "square_B_coins",
+   "group": "skill_nodes",
+   "file_1x": "skill_tree/nodes/square_B_coins.png",
+   "file_3x": "skill_tree/nodes/square_B_coins_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "shape": "square",
+   "branch_color": "mint",
+   "branch": "B_coins",
+   "native": "24x24"
+  },
+  {
+   "id": "diamond_B_coins",
+   "group": "skill_nodes",
+   "file_1x": "skill_tree/nodes/diamond_B_coins.png",
+   "file_3x": "skill_tree/nodes/diamond_B_coins_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "shape": "diamond",
+   "branch_color": "mint",
+   "branch": "B_coins",
+   "native": "24x24"
+  },
+  {
+   "id": "square_F_synergy",
+   "group": "skill_nodes",
+   "file_1x": "skill_tree/nodes/square_F_synergy.png",
+   "file_3x": "skill_tree/nodes/square_F_synergy_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "shape": "square",
+   "branch_color": "forge",
+   "branch": "F_synergy",
+   "native": "24x24"
+  },
+  {
+   "id": "diamond_F_synergy",
+   "group": "skill_nodes",
+   "file_1x": "skill_tree/nodes/diamond_F_synergy.png",
+   "file_3x": "skill_tree/nodes/diamond_F_synergy_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "shape": "diamond",
+   "branch_color": "forge",
+   "branch": "F_synergy",
+   "native": "24x24"
+  },
+  {
+   "id": "square_E_cursor",
+   "group": "skill_nodes",
+   "file_1x": "skill_tree/nodes/square_E_cursor.png",
+   "file_3x": "skill_tree/nodes/square_E_cursor_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "shape": "square",
+   "branch_color": "relic",
+   "branch": "E_cursor",
+   "native": "24x24"
+  },
+  {
+   "id": "diamond_E_cursor",
+   "group": "skill_nodes",
+   "file_1x": "skill_tree/nodes/diamond_E_cursor.png",
+   "file_3x": "skill_tree/nodes/diamond_E_cursor_3x.png",
+   "frame_size": {
+    "w": 24,
+    "h": 24
+   },
+   "frames": 1,
+   "frame_rects": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 24,
+     "h": 24
+    }
+   ],
+   "shape": "diamond",
+   "branch_color": "relic",
+   "branch": "E_cursor",
+   "native": "24x24"
+  }
+ ]
+}
