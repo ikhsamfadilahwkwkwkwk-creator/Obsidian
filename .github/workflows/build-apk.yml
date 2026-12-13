@@ -1,0 +1,68 @@
+name: Build Android APK
+on:
+  workflow_dispatch:
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Build native WebView APK
+        run: |
+          SDK="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          yes | "$SDK/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
+          "$SDK/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "platforms;android-35" "build-tools;35.0.0" >/dev/null
+          rm -rf apkproj && mkdir -p apkproj/app/src/main/java/com/obsidiantower/game apkproj/app/src/main/assets/www
+          cp index.html manifest.webmanifest apkproj/app/src/main/assets/www/
+          cp -r src apkproj/app/src/main/assets/www/src
+          cp -r assets apkproj/app/src/main/assets/www/assets
+          printf 'sdk.dir=%s\n' "$SDK" > apkproj/local.properties
+          printf 'pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }\ndependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }\nrootProject.name = "ObsidianTower"\ninclude(":app")\n' > apkproj/settings.gradle
+          printf "plugins { id 'com.android.application' version '8.7.2' apply false }\n" > apkproj/build.gradle
+          printf "org.gradle.jvmargs=-Xmx2048m\nandroid.useAndroidX=true\n" > apkproj/gradle.properties
+          printf "plugins { id 'com.android.application' }\nandroid { namespace 'com.obsidiantower.game'; compileSdk 35; defaultConfig { applicationId 'com.obsidiantower.game'; minSdk 24; targetSdk 35; versionCode 1; versionName '1.0' } }\ndependencies { implementation 'androidx.webkit:webkit:1.12.1' }\n" > apkproj/app/build.gradle
+          printf '<manifest xmlns:android="http://schemas.android.com/apk/res/android"><application android:label="Obsidian Tower" android:hardwareAccelerated="true" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"><activity android:name=".MainActivity" android:exported="true" android:screenOrientation="portrait"><intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter></activity></application></manifest>\n' > apkproj/app/src/main/AndroidManifest.xml
+          cat > apkproj/app/src/main/java/com/obsidiantower/game/MainActivity.java << 'EOF'
+          package com.obsidiantower.game;
+          import android.app.Activity;
+          import android.os.Bundle;
+          import android.webkit.WebResourceRequest;
+          import android.webkit.WebResourceResponse;
+          import android.webkit.WebSettings;
+          import android.webkit.WebView;
+          import android.webkit.WebViewClient;
+          import androidx.webkit.WebViewAssetLoader;
+          public class MainActivity extends Activity {
+            @Override
+            protected void onCreate(Bundle savedInstanceState) {
+              super.onCreate(savedInstanceState);
+              WebView wv = new WebView(this);
+              WebSettings s = wv.getSettings();
+              s.setJavaScriptEnabled(true);
+              s.setDomStorageEnabled(true);
+              s.setBuiltInZoomControls(false);
+              WebViewAssetLoader loader = new WebViewAssetLoader.Builder()
+                .addPathHandler("/assets/", new WebViewAssetLoader.AssetsPathHandler(this))
+                .build();
+              wv.setWebViewClient(new WebViewClient() {
+                @Override
+                public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
+                  return loader.shouldInterceptRequest(req.getUrl());
+                }
+              });
+              setContentView(wv);
+              wv.loadUrl("https://appassets.androidplatform.net/assets/www/index.html");
+            }
+          }
+          EOF
+          curl -sL https://services.gradle.org/distributions/gradle-8.9-bin.zip -o /tmp/g.zip
+          unzip -q /tmp/g.zip -d /tmp
+          /tmp/gradle-8.9/bin/gradle -p apkproj assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v6
+        with:
+          name: obsidian-tower-debug-apk
+          path: apkproj/app/build/outputs/apk/debug/app-debug.apk
+          
