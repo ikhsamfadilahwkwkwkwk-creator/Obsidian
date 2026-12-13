@@ -1,0 +1,25 @@
+name: Unzip Repo
+on:
+  push:
+    branches: ["main"]
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: |
+          if [ -f Pixel-fixed.zip ]; then
+            rm -rf tmp_pkg && mkdir -p tmp_pkg
+            unzip -o Pixel-fixed.zip -d tmp_pkg >/dev/null
+            rm -rf tmp_pkg/.github/workflows
+            cp -rf tmp_pkg/* .
+            rm -rf tmp_pkg Pixel-fixed.zip
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Extract Obsidian Tower repo" || exit 0
+            git push
+          fi
+          
